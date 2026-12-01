@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Md. Nagib Mahfuz</title>
+  <meta name="description" content="Md. Nagib Mahfuz — EEE graduate from BUET working on nanophotonics, phase-change photonic devices, and machine-learning-driven inverse design.">
+  <meta name="author" content="Md. Nagib Mahfuz">
+  <meta property="og:title" content="Md. Nagib Mahfuz">
+  <meta property="og:description" content="Nanophotonics · Phase-change photonic memory · Inverse design · BUET EEE">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/research_rl_cell.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231e4f7a'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='34' font-weight='600' fill='%23fff'%3EN%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css?v=2">
+  <script>
+    try { var t = localStorage.getItem('theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  </script>
+</head>
+<body>
+
+<!-- icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4zM4 7l8 6 8-6"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
+  <symbol id="i-gate" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 16h14a16 16 0 0 1 0 32H18z"/><path d="M6 24h12M6 40h12M48 32h10"/><circle cx="51" cy="32" r="0" /></g></symbol>
+</svg>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top">Nagib Mahfuz</a>
+    <div class="header-right">
+      <nav aria-label="Primary">
+        <ul class="nav" id="nav">
+          <li><a href="#about">About</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#awards">Awards</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark mode"><svg width="18" height="18"><use href="#i-moon"/></svg></button>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg width="20" height="20"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ ABOUT ============ -->
+  <section class="hero" id="about">
+    <div class="wrap">
+      <div class="hero-grid">
+        <img class="portrait" src="assets/img/profile.jpg" alt="Portrait of Md. Nagib Mahfuz" width="220" height="275">
+        <div>
+          <h1>Md. Nagib Mahfuz</h1>
+          <p class="role">
+            <strong>Adjunct Lecturer</strong>, Uttara University<br>
+            B.Sc. in Electrical &amp; Electronic Engineering, <strong>BUET</strong> &middot; Major: Electronics &amp; Photonics
+          </p>
+          <ul class="links">
+            <li><a href="mailto:nagibmahfuz.166@gmail.com"><svg><use href="#i-mail"/></svg>Email</a></li>
+            <li><a href="https://github.com/Nagib005" target="_blank" rel="noopener"><svg><use href="#i-github"/></svg>GitHub</a></li>
+            <li><a href="assets/CV_Md_Nagib_Mahfuz.pdf" target="_blank" rel="noopener"><svg><use href="#i-doc"/></svg>Curriculum Vitae</a></li>
+            <li><span class="loc"><svg><use href="#i-pin"/></svg>Dhaka, Bangladesh</span></li>
+          </ul>
+          <div class="bio">
+            <p>I am an electrical engineer from the Bangladesh University of Engineering and Technology (BUET), where I completed my B.Sc. in Electrical and Electronic Engineering with a major in Electronics and Photonics (CGPA 3.90/4.00, merit position 22 of 204). I currently teach undergraduate courses on materials, solid-state devices, and power electronics as an Adjunct Lecturer at Uttara University.</p>
+            <p>My research sits where nanophotonics meets machine learning. Working with Prof. Md. Zahurul Islam, I design plasmonic phase-change memory cells on silicon photonics and use inverse design (adjoint optimization, deep surrogate networks, and reinforcement learning) to find device geometries that parameter sweeps miss. I am especially interested in how such non-volatile photonic elements can act as the weights of optical neural networks.</p>
+          </div>
+          <div class="interests">
+            <p class="label">Research interests</p>
+            <ul class="chips">
+              <li>Nanophotonics</li><li>Plasmonics</li><li>Photonic Integrated Circuits</li>
+              <li>Phase-Change &amp; Reconfigurable Photonics</li><li>Photonic Neuromorphic Computing</li>
+              <li>Inverse Design</li><li>Deep Learning for Photonic Design</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="news">
+        <p class="label">News</p>
+        <ul>
+          <li><time datetime="2026-09">Sep 2026</time><span>Joined <b>Uttara University</b> as an Adjunct Lecturer.</span></li>
+          <li><time datetime="2026-09">Sep 2026</time><span>Presented our chest X-ray shortcut-learning audit at <b>IEEE BECITHCON 2026</b>, Dhaka.</span></li>
+          <li><time datetime="2026-06">Jun 2026</time><span>Completed my B.Sc. in EEE at BUET with Honours (CGPA 3.90).</span></li>
+          <li><time datetime="2026-05">May 2026</time><span>Team Nyquist placed <b>First Runner-Up</b> in the IEEE Signal Processing Cup 2026 at ICASSP 2026, Barcelona.</span></li>
+          <li><time datetime="2025-11">Nov 2025</time><span>Our IoT and machine-learning health-monitoring paper appeared at <b>IEEE RAAICON 2025</b>.</span></li>
+          <li><time datetime="2025-11">Nov 2025</time><span>VLSI engineering internship at Siliconova Ltd.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESEARCH ============ -->
+  <section class="block" id="research">
+    <div class="wrap">
+      <div class="sec-head"><h2>Research</h2></div>
+      <p class="sec-intro">Non-volatile photonic memory built from the phase-change material Ge<sub>2</sub>Sb<sub>2</sub>Se<sub>4</sub>Te<sub>1</sub> (GSST), designed with full-wave simulation and learned optimizers, and taken toward optical computing.</p>
+
+      <div class="research">
+
+        <article class="r-item">
+          <figure class="r-fig">
+            <div class="frame"><img src="assets/img/research_rl_cell.jpg" alt="3D schematic of a plasmonic GSST memory cell on a silicon waveguide with five silver nanowires and an Ag/GSST/Ag ring antenna" loading="lazy"></div>
+            <figcaption>Plasmonic GSST memory cell: a silver-nanowire chain and an Ag/GSST/Ag ring antenna on a 90&nbsp;nm silicon strip.</figcaption>
+          </figure>
+          <div>
+            <div class="r-meta"><span class="status">Manuscript under review</span><span class="when">2026</span></div>
+            <h3>Reinforcement-learning inverse design of a broadband plasmonic GSST memory cell for multilevel photonic neural networks</h3>
+            <p class="sub">with C. Biswas (INRS, Canada), R. K. Chowdhury, and Prof. M. Z. Islam</p>
+            <ul class="points">
+              <li>Redesigned the cell for the telecom C-band (1530–1565 nm) and scored it by its <em>band-worst</em> read contrast, not by its contrast at one wavelength.</li>
+              <li>A multi-objective deep Q-network learns directly from 3D FDTD simulations and trades contrast against GSST volume, with no training data prepared in advance.</li>
+              <li>Partially crystallized states give 16 weight levels per cell in a wavelength-multiplexed photonic CNN.</li>
+            </ul>
+            <div class="stats">
+              <div class="stat"><b>15.0 → 62.1%</b><span>band-worst contrast</span></div>
+              <div class="stat"><b>−86%</b><span>GSST volume</span></div>
+              <div class="stat"><b>±5 nm</b><span>fabrication tolerance</span></div>
+              <div class="stat"><b>99.0%</b><span>MNIST, photonic CNN</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="r-item">
+          <figure class="r-fig">
+            <div class="frame"><img src="assets/img/research_thesis.jpg" alt="Layered 3D model of the all-optical phase-change memory: silicon core, SiO2 cladding, silver nanowires and GSST ring" loading="lazy"></div>
+            <figcaption>Device stack studied in the thesis (Si, SiO<sub>2</sub>, Ag, GSST).</figcaption>
+          </figure>
+          <div>
+            <div class="r-meta"><span class="status muted">Undergraduate thesis · Completed</span><span class="when">2025 – 2026</span></div>
+            <h3>Inverse Design of an All-Optical Phase-Change Photonic Memory</h3>
+            <p class="sub">Supervisor: <a href="https://eee.buet.ac.bd/people/faculty/dmzi" target="_blank" rel="noopener">Dr. Md. Zahurul Islam</a>, Professor, Dept. of EEE, BUET</p>
+            <ul class="points">
+              <li>Compared adjoint and deep-learning inverse design for a plasmonically enhanced GSST memory cell; adjoint shape optimization (Lumerical FDTD / LumOpt) raised read contrast to 60%.</li>
+              <li>Built a Fourier-feature forward surrogate and a tandem inverse network with augmentation, ensembling, and gradient refinement.</li>
+              <li>Validated every predicted geometry with full FDTD, which makes near-instant design possible without repeated full-wave runs.</li>
+            </ul>
+            <div class="stats">
+              <div class="stat"><b>60%</b><span>read contrast (adjoint)</span></div>
+              <div class="stat"><b>R² &gt; 0.99</b><span>forward surrogate</span></div>
+              <div class="stat"><b>−91%</b><span>spectrum-recovery error</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="r-item">
+          <figure class="r-fig">
+            <div class="frame bleed"><img src="assets/img/research_ocnn.jpg" alt="Simulated electric-field intensity map at the GSST ring antenna, showing strong field confinement in the gap" loading="lazy"></div>
+            <figcaption>Field intensity at the GSST ring antenna at 1550&nbsp;nm (crystalline state).</figcaption>
+          </figure>
+          <div>
+            <div class="r-meta"><span class="status">In progress</span></div>
+            <h3>Optical Convolutional Neural Network with Phase-Change Weight Cells</h3>
+            <p class="sub">System-level integration of the plasmonic GSST cell as a multilevel weight element</p>
+            <ul class="points">
+              <li>Extracted 7 distinct transmission states with effective-medium theory and FDTD sweeps, and realised signed weights with differential cell pairs.</li>
+              <li>Modelled circuit-level dynamics in Luceda IPKISS / Caphe with quantization- and noise-aware training.</li>
+            </ul>
+            <div class="stats">
+              <div class="stat"><b>7</b><span>transmission levels</span></div>
+              <div class="stat"><b>96.3%</b><span>MNIST accuracy</span></div>
+              <div class="stat"><b>0.2%</b><span>gap to floating point</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="r-item no-fig">
+          <div>
+            <div class="r-meta"><span class="status">First Runner-Up</span><span class="when">IEEE SP Cup 2026 · ICASSP 2026, Barcelona</span></div>
+            <h3>Spatially-Selective Speech Enhancement for Audio-Visual Zoom on Smartphones</h3>
+            <p class="sub">Team Nyquist, BUET &middot; Advisor: Dr. Mohammad Ariful Haque, Dept. of EEE, BUET</p>
+            <ul class="points">
+              <li>Built a direction-controlled speech enhancement pipeline around a recurrent neural spatial filter (JNF-SSF) for a two-microphone (8&nbsp;cm) smartphone array, robust to spatial aliasing above 2.1&nbsp;kHz.</li>
+              <li>Deployed the INT8-quantized ONNX model in a real-time Android app where a pinch-zoom on the camera also zooms the audio.</li>
+            </ul>
+            <div class="stats">
+              <div class="stat"><b>12.88 dB</b><span>OSINR, anechoic</span></div>
+              <div class="stat"><b>0.90</b><span>STOI, anechoic</span></div>
+              <div class="stat"><b>11.04 dB</b><span>OSINR, reverberant</span></div>
+              <div class="stat"><b>0.86</b><span>STOI, reverberant</span></div>
+            </div>
+            <div class="inline-links"><a href="https://drive.google.com/file/d/1OE88pCeoRhf5kjfrq47OHVSa-VoCzZCC/view?usp=sharing" target="_blank" rel="noopener">View certificate ↗</a></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PUBLICATIONS ============ -->
+  <section class="block" id="publications">
+    <div class="wrap">
+      <div class="sec-head"><h2>Publications</h2></div>
+
+      <div class="pub-group">
+        <h3>Journal manuscripts</h3>
+        <ol class="pubs">
+          <li class="pub">
+            <span class="tag-id">[J1]</span>
+            <div>
+              <p class="title">Reinforcement learning–based inverse design of a broadband plasmonic GSST memory cell for multilevel photonic neural networks</p>
+              <p class="authors"><b>M. N. Mahfuz</b>, C. Biswas, R. K. Chowdhury, and M. Z. Islam</p>
+              <p class="venue">Manuscript under review, 2026.</p>
+              <div class="actions"><span class="status">Under review</span></div>
+            </div>
+            <div class="thumb"><img src="assets/img/research_rl_cell.jpg" alt="" loading="lazy"></div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="pub-group">
+        <h3>Conference papers</h3>
+        <ol class="pubs">
+          <li class="pub">
+            <span class="tag-id">[C2]</span>
+            <div>
+              <p class="title">Beyond Accuracy: An Empirical Risk Assessment of Shortcut and Segmentation Dependence in Chest X-Ray Classification</p>
+              <p class="authors">S. Ahmed, K. A. Rahman, <b>M. N. Mahfuz</b>, and M. Ahmed</p>
+              <p class="venue">2026 IEEE Int. Conf. on Biomedical Engineering, Computer and Information Technology for Health (BECITHCON), IUBAT, Dhaka, Sept. 4–5, 2026.</p>
+              <div class="actions"><span class="status muted">Presented</span></div>
+            </div>
+            <div class="thumb"><img src="assets/img/pub_becithcon.jpg" alt="" loading="lazy"></div>
+          </li>
+          <li class="pub">
+            <span class="tag-id">[C1]</span>
+            <div>
+              <p class="title">Machine Learning and IoT Based Automated Remote Health Monitoring and Alert System</p>
+              <p class="authors"><b>M. N. Mahfuz</b>, S. Ahmed, M. S. Hasan, and M. H. Rahman</p>
+              <p class="venue">2025 IEEE 4th Int. Conf. on Robotics, Automation, Artificial-Intelligence and Internet-of-Things (RAAICON), Dhaka, 2025, pp. 327–332.</p>
+              <div class="actions">
+                <a class="btn-sm" href="https://doi.org/10.1109/RAAICON69033.2025.11502033" target="_blank" rel="noopener">DOI</a>
+                <a class="btn-sm" href="https://github.com/Nagib005/Machine-Learning-and-IoT-Based-Automated-Remote-Health-Monitoring-and-Alert-System" target="_blank" rel="noopener">Code</a>
+              </div>
+            </div>
+            <div class="thumb"><img src="assets/img/pub_raaicon.jpg" alt="" loading="lazy"></div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section class="block" id="experience">
+    <div class="wrap">
+      <div class="sec-head"><h2>Experience</h2></div>
+      <ol class="timeline">
+        <li class="tl">
+          <time>Sep 2026 – Present</time>
+          <div>
+            <h3>Adjunct Lecturer</h3>
+            <p class="org">Uttara University, Dhaka</p>
+            <p>Teaching undergraduate classes on Electrical Properties of Materials, Solid State Devices, and Power Electronics.</p>
+          </div>
+        </li>
+        <li class="tl">
+          <time>2025 – 2026</time>
+          <div>
+            <h3>Undergraduate Researcher, Photonics</h3>
+            <p class="org">Department of EEE, BUET &middot; Supervisor: Prof. Md. Zahurul Islam</p>
+            <p>Inverse design of plasmonic phase-change memory and its use in optical neural networks (see <a href="#research">Research</a>).</p>
+          </div>
+        </li>
+        <li class="tl">
+          <time>Nov 2025</time>
+          <div>
+            <h3>VLSI Engineering Intern</h3>
+            <p class="org">Siliconova Ltd.</p>
+            <p>Hands-on exposure to the end-to-end VLSI design flow: RTL, verification, DFT, physical design, analog design, and layout. <a href="https://drive.google.com/file/d/16FEPvnWIKaB9XMFpjI0BC0aNkjKeaeZY/view?usp=sharing" target="_blank" rel="noopener">Certificate ↗</a></p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ EDUCATION ============ -->
+  <section class="block" id="education">
+    <div class="wrap">
+      <div class="sec-head"><h2>Education</h2></div>
+
+      <div class="edu">
+        <div>
+          <h3>B.Sc. in Electrical and Electronic Engineering</h3>
+          <p class="org">Bangladesh University of Engineering and Technology (BUET), Dhaka</p>
+          <div class="kpis">
+            <div class="kpi"><b>3.90</b><span>CGPA out of 4.00</span></div>
+            <div class="kpi"><b>22 / 204</b><span>merit position (top 11%)</span></div>
+          </div>
+          <dl class="facts">
+            <dt>Period</dt><dd>Nov 2021 – Jun 2026</dd>
+            <dt>Major</dt><dd>Electronics and Photonics</dd>
+            <dt>Distinction</dt><dd>Degree awarded with Honours</dd>
+            <dt>Honors</dt><dd>Dean's List Award; University Merit Scholarship</dd>
+            <dt>Thesis</dt><dd>Inverse Design of an All-Optical Phase-Change Photonic Memory (A+)</dd>
+          </dl>
+          <p class="note">Before BUET, I qualified in the national medical admission test and completed one term of the MBBS program at Rajshahi Medical College (Apr – Nov 2021).</p>
+        </div>
+
+        <div class="chart-card">
+          <h4>Term GPA</h4>
+          <p class="cap">Eight terms, Level 1 to Level 4. Dashed line: final CGPA.</p>
+          <div class="chart" id="gpaChart"></div>
+          <table class="sr-only">
+            <caption>Term GPA by term</caption>
+            <thead><tr><th>Term</th><th>GPA</th></tr></thead>
+            <tbody>
+              <tr><td>Level 1 Term 1</td><td>3.79</td></tr><tr><td>Level 1 Term 2</td><td>3.98</td></tr>
+              <tr><td>Level 2 Term 1</td><td>3.67</td></tr><tr><td>Level 2 Term 2</td><td>3.96</td></tr>
+              <tr><td>Level 3 Term 1</td><td>3.87</td></tr><tr><td>Level 3 Term 2</td><td>3.96</td></tr>
+              <tr><td>Level 4 Term 1</td><td>3.92</td></tr><tr><td>Level 4 Term 2</td><td>4.00</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="coursework">
+        <div>
+          <h4>Photonics &amp; devices</h4>
+          <ul>
+            <li><span>Optoelectronics</span><span>A+</span></li>
+            <li><span>Processing &amp; Fabrication Technology</span><span>A+</span></li>
+            <li><span>Semiconductor &amp; Nano Devices</span><span>A+</span></li>
+            <li><span>Nano-electronics &amp; Nanotechnology</span><span>A+</span></li>
+            <li><span>Compound Semiconductor Devices</span><span>A</span></li>
+            <li><span>Solid State Devices</span><span>A+</span></li>
+            <li><span>Electrical Properties of Materials</span><span>A+</span></li>
+            <li><span>Engineering Electromagnetics</span><span>A</span></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Circuits &amp; VLSI</h4>
+          <ul>
+            <li><span>VLSI Circuits &amp; Design</span><span>A+</span></li>
+            <li><span>Analog Integrated Circuits &amp; Design</span><span>A+</span></li>
+            <li><span>Digital Electronics</span><span>A</span></li>
+            <li><span>Microprocessors &amp; Embedded Systems</span><span>A</span></li>
+            <li><span>Power Electronics</span><span>A+</span></li>
+            <li><span>Electronic Circuits II</span><span>A+</span></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Signals, systems &amp; math</h4>
+          <ul>
+            <li><span>Digital Signal Processing I</span><span>A+</span></li>
+            <li><span>Control Systems I</span><span>A+</span></li>
+            <li><span>Communication Systems II</span><span>A+</span></li>
+            <li><span>Probability &amp; Statistics</span><span>A+</span></li>
+            <li><span>Linear Algebra</span><span>A+</span></li>
+            <li><span>Ordinary &amp; Partial Differential Eqns.</span><span>A+</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="block" id="projects">
+    <div class="wrap">
+      <div class="sec-head"><h2>Projects</h2></div>
+      <p class="sec-intro">Laboratory design projects from my undergraduate study at BUET, grouped by academic year. Each links to its repository on GitHub.</p>
+
+      <!-- Senior -->
+      <div class="year">
+        <div class="year-head"><h3>Senior Year</h3><span>Level 4 · 2025 – 2026</span></div>
+        <div class="cards">
+          <article class="card">
+            <div class="media"><img src="assets/img/proj_vlsi.jpg" alt="Final routed chip layout in Cadence Innovus" loading="lazy"></div>
+            <div class="body">
+              <p class="course">EEE 468 · VLSI Circuits &amp; Design Lab · Apr 2026</p>
+              <h4>16-bit Binary Square Rooter: RTL to GDS</h4>
+              <p>Shift-and-subtract integer square root in Verilog, verified with a layered SystemVerilog testbench and taken through synthesis, place and route at 45&nbsp;nm with zero DRC violations.</p>
+              <ul class="tags"><li>Verilog</li><li>SystemVerilog</li><li>Cadence Genus</li><li>Innovus</li></ul>
+              <a class="more" href="https://github.com/Nagib005/16-bit-Binary-Square-Rooter-RTL-to-GDS-VLSI-Design" target="_blank" rel="noopener">View on GitHub <svg><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="media"><img src="assets/img/proj_iot.jpg" alt="Assembled IoT health monitoring boards with ESP32, sensors and displays" loading="lazy"></div>
+            <div class="body">
+              <p class="course">EEE 416 · Microprocessors &amp; Embedded Systems Lab · Jul 2025</p>
+              <h4>IoT-Based Patient Health Monitoring System</h4>
+              <p>Multi-sensor ESP32 system for heart rate, SpO<sub>2</sub>, ECG, temperature and fall detection, streaming to the cloud with automated alerts. Grew into the RAAICON 2025 paper.</p>
+              <ul class="tags"><li>ESP32</li><li>MAX30102</li><li>AD8232</li><li>MPU6050</li></ul>
+              <a class="more" href="https://github.com/Nagib005/IoT-Based-Patient-Health-Monitoring-System" target="_blank" rel="noopener">View on GitHub <svg><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="media"><img src="assets/img/proj_lna.jpg" alt="Cadence Virtuoso schematic of the CMOS low-noise amplifier" loading="lazy"></div>
+            <div class="body">
+              <p class="course">EEE 466 · Analog Integrated Circuits Lab · Jul 2025</p>
+              <h4>Low-Noise RF Amplifier at 1.8&nbsp;GHz</h4>
+              <p>CMOS low-noise amplifier designed and simulated in Cadence Virtuoso for high gain, low noise figure, and input/output impedance matching.</p>
+              <ul class="tags"><li>Cadence Virtuoso</li><li>CMOS</li><li>RF</li></ul>
+              <a class="more" href="https://github.com/Nagib005/Design-of-Low-Noise-RF-amplifier-for-wireless-communication" target="_blank" rel="noopener">View on GitHub <svg><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Junior -->
+      <div class="year">
+        <div class="year-head"><h3>Junior Year</h3><span>Level 3 · 2023 – 2025</span></div>
+        <div class="cards">
+          <article class="card">
+            <div class="media"><img src="assets/img/proj_uvc.jpg" alt="Four-wheeled UVC disinfection robot prototype with sensors" loading="lazy"></div>
+            <div class="body">
+              <p class="course">EEE 318 · Control Systems I Lab · Dec 2024</p>
+              <h4>UVC Disinfection Robot</h4>
+              <p>Autonomous robot with line following and PID-controlled obstacle avoidance, carrying a UVC lamp for disinfection.</p>
+              <ul class="tags"><li>Arduino</li><li>PID control</li><li>Sensors</li></ul>
+              <a class="more" href="https://github.com/Nagib005/LINE-FOLLOWING-AND-OBSTACLE-AVOIDING-BASED-UVC-DISINFECTION-ROBOT" target="_blank" rel="noopener">View on GitHub <svg><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="media"><img src="assets/img/proj_triac.jpg" alt="Oscilloscope capture of the phase-controlled AC waveform" loading="lazy"></div>
+            <div class="body">
+              <p class="course">EEE 316 · Power Electronics Lab · Dec 2024</p>
+              <h4>TRIAC-Based AC Power Control</h4>
+              <p>AC power regulation by phase-angle control, with zero-crossing detection and 555-timer gate pulses, built and measured on hardware.</p>
+              <ul class="tags"><li>TRIAC</li><li>555 timer</li><li>Proteus</li></ul>
+              <a class="more" href="https://github.com/Nagib005/Phase-Angle-Control-Method-of-Power-Regulation-Using-TRIAC" target="_blank" rel="noopener">View on GitHub <svg><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="media placeholder" aria-hidden="true"><svg><use href="#i-gate"/></svg><span>Digital logic</span></div>
+            <div class="body">
+              <p class="course">EEE 304 · Digital Electronics Lab · Dec 2024</p>
+              <h4>Password-Protected Automated Car Parking</h4>
+              <p>Parking system using digital logic, IR sensors, and timer-based billing, simulated in Proteus.</p>
+              <ul class="tags"><li>Digital logic</li><li>IR sensors</li><li>Proteus</li></ul>
+              <a class="more" href="https://github.com/Nagib005/Password-Protected-Automated-Car-Parking-System" target="_blank" rel="noopener">View on GitHub <svg><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="media"><img src="assets/img/proj_tumor.jpg" alt="MRI samples of glioma, meningioma and pituitary tumors in three planes" loading="lazy"></div>
+            <div class="body">
+              <p class="course">EEE 312 · Digital Signal Processing I Lab · Mar 2024</p>
+              <h4>Brain Tumor Detection &amp; Classification</h4>
+              <p>CNN that classifies brain MRI scans into glioma, meningioma, and pituitary tumors, with augmentation and per-class evaluation.</p>
+              <ul class="tags"><li>MATLAB</li><li>CNN</li><li>Medical imaging</li></ul>
+              <a class="more" href="https://github.com/Nagib005/Brain-Tumor-Detection-Classification" target="_blank" rel="noopener">View on GitHub <svg><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="media"><img src="assets/img/proj_am.jpg" alt="Oscilloscope showing the modulating and demodulated signals" loading="lazy"></div>
+            <div class="body">
+              <p class="course">EEE 310 · Communication Systems I Lab · Mar 2024</p>
+              <h4>AM Transmitter &amp; Receiver</h4>
+              <p>Amplitude-modulation link built from oscillators, a BJT modulator, and an envelope detector, then tested on the bench.</p>
+              <ul class="tags"><li>Analog circuits</li><li>BJT</li><li>Multisim</li></ul>
+              <a class="more" href="https://github.com/Nagib005/Design-of-Amplitude-Modulation-Transmitter-Receiver" target="_blank" rel="noopener">View on GitHub <svg><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="media contain"><img src="assets/img/proj_hybrid.jpg" alt="I–V and P–V characteristics of the simulated PV array" loading="lazy"></div>
+            <div class="body">
+              <p class="course">EEE 306 · Power System I Lab · Mar 2024</p>
+              <h4>Hybrid Solar–Wind Power System</h4>
+              <p>Grid-connected PV and wind generation with perturb-and-observe MPPT, power converters, and synchronization, modelled in Simulink.</p>
+              <ul class="tags"><li>MATLAB</li><li>Simulink</li><li>MPPT</li></ul>
+              <a class="more" href="https://github.com/Nagib005/Hybrid-Power-Generation-Through-Solar-Wind-Power-System-" target="_blank" rel="noopener">View on GitHub <svg><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Sophomore -->
+      <div class="year">
+        <div class="year-head"><h3>Sophomore Year</h3><span>Level 2 · 2022 – 2023</span></div>
+        <div class="cards">
+          <article class="card">
+            <div class="media"><img src="assets/img/proj_syncgen.jpg" alt="Rewound stator of the converted machine" loading="lazy"></div>
+            <div class="body">
+              <p class="course">EEE 206 · Energy Conversion Lab · 2023</p>
+              <h4>3-Phase Synchronous Generator from an Induction Motor</h4>
+              <p>Converted an induction motor into a synchronous generator by rewinding the stator and modifying the rotor, then tested its characteristics in the lab.</p>
+              <ul class="tags"><li>Machine design</li><li>Winding</li><li>Testing</li></ul>
+              <a class="more" href="https://github.com/Nagib005/Design-of-3-Phase-Synchronous-Generator" target="_blank" rel="noopener">View on GitHub <svg><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="media contain"><img src="assets/img/proj_inverter.jpg" alt="PSpice schematic of the MOSFET H-bridge" loading="lazy"></div>
+            <div class="body">
+              <p class="course">EEE 208 · Electronic Circuits II Lab · Sep 2023</p>
+              <h4>DC-to-AC Inverter using PWM</h4>
+              <p>Sine-triangle PWM driving a MOSFET H-bridge, with filtering for a sinusoidal output, simulated in PSpice.</p>
+              <ul class="tags"><li>PSpice</li><li>H-bridge</li><li>PWM</li></ul>
+              <a class="more" href="https://github.com/Nagib005/DC-to-AC-Inverter-using-PWM-Switching-" target="_blank" rel="noopener">View on GitHub <svg><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="media contain"><img src="assets/img/proj_pendulum.jpg" alt="MATLAB app showing angle and angular-velocity plots and the pendulum trajectory" loading="lazy"></div>
+            <div class="body">
+              <p class="course">EEE 212 · Numerical Technique Lab · 2023</p>
+              <h4>Animated Double Pendulum</h4>
+              <p>Interactive MATLAB app that solves the double pendulum with Euler and improved Euler methods to explore chaotic motion, phase space, and energy.</p>
+              <ul class="tags"><li>MATLAB App Designer</li><li>ODEs</li></ul>
+              <a class="more" href="https://github.com/Nagib005/Animated-Double-Pendulum" target="_blank" rel="noopener">View on GitHub <svg><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AWARDS ============ -->
+  <section class="block" id="awards">
+    <div class="wrap">
+      <div class="sec-head"><h2>Awards &amp; Honors</h2></div>
+      <ul class="awards">
+        <li><div class="what"><b>First Runner-Up</b>, IEEE Signal Processing Society Signal Processing Cup 2026<small>Held at IEEE ICASSP 2026, Barcelona, Spain &middot; <a href="https://drive.google.com/file/d/1OE88pCeoRhf5kjfrq47OHVSa-VoCzZCC/view?usp=sharing" target="_blank" rel="noopener">Certificate ↗</a></small></div><time>May 2026</time></li>
+        <li><div class="what"><b>Dean's List Award</b><small>Bangladesh University of Engineering and Technology</small></div><time>BUET</time></li>
+        <li><div class="what"><b>University Merit Scholarship</b><small>Bangladesh University of Engineering and Technology</small></div><time>BUET</time></li>
+        <li><div class="what"><b>Talentpool Scholarship</b><small>Junior School Certificate, Secondary School Certificate and Higher Secondary Certificate board examinations</small></div><time>JSC · SSC · HSC</time></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="block" id="skills">
+    <div class="wrap">
+      <div class="sec-head"><h2>Skills</h2></div>
+      <dl class="skills">
+        <dt>Photonics simulation</dt><dd>Ansys Lumerical (FDTD, LumOpt), Luceda IPKISS / Caphe, COMSOL Multiphysics</dd>
+        <dt>Circuits &amp; EDA</dt><dd>Cadence (Virtuoso, Genus, Innovus), PSpice, Proteus, AutoCAD, PSAF</dd>
+        <dt>Programming</dt><dd>Python, MATLAB, C/C++, Verilog / SystemVerilog</dd>
+        <dt>Methods</dt><dd>Adjoint optimization, deep surrogate &amp; inverse networks, reinforcement learning, quantization-aware training</dd>
+        <dt>Hardware</dt><dd>Arduino, ESP32, FPGA</dd>
+        <dt>Writing</dt><dd>LaTeX (Overleaf), Microsoft Office</dd>
+      </dl>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="wrap foot-grid">
+    <div>
+      <h2>Get in touch</h2>
+      <p>I am happy to talk about research, collaboration, or graduate study.</p>
+      <p><a href="mailto:nagibmahfuz.166@gmail.com">nagibmahfuz.166@gmail.com</a> &middot; <a href="https://github.com/Nagib005" target="_blank" rel="noopener">github.com/Nagib005</a></p>
+    </div>
+    <p class="fine">© 2026 Md. Nagib Mahfuz<br>Last updated December 2026</p>
+  </div>
+</footer>
+
+<script src="assets/main.js?v=2" defer></script>
+</body>
+</html>
