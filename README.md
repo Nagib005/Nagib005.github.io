@@ -39,7 +39,7 @@ python -m http.server 8000      # then open http://localhost:8000
 
 - **News**: add or remove `<li>` items in the `News` block near the top of `index.html`.
 - **New publication**: copy one `<li class="pub">` block in *Publications*. Once the journal paper is accepted,
-  change its "Under review" badge to a `DOI` button (copy the one from [C1]).
+  change its "Under preparation" badge to a `DOI` button (copy the one from [C1]).
 - **New project**: copy one `<article class="card">` block, add an image to `assets/img/`.
 - **Accent color**: change `--accent` in `assets/style.css` (both the light and dark sets).
 - **Updated CV**: replace `assets/CV_Md_Nagib_Mahfuz.pdf`, keeping the same file name.
